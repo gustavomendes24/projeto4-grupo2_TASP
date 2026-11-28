@@ -13,7 +13,7 @@ Material da componente prática: NaCl + água (+ metanol) com Debye–Hückel, A
 
 ## Como abrir o notebook
 
-1. Clicar aqui: [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/UTILIZADOR/projeto4-grupo2/blob/main/notebooks/Projeto4_Grupo2_Pratica_Aula.ipynb)
+1. Clicar aqui: [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gustavomendes24/projeto4-grupo2_TASP/blob/main/notebooks/Projeto4_Grupo2_Pratica_Aula.ipynb)
 2. No Colab: **Ficheiro → Guardar uma cópia no Drive**, para poderem escrever e guardar as vossas alterações.
 3. Correr as células por ordem (`Shift + Enter`). As células marcadas com `# >>> A FAZER NA AULA` são resolvidas em conjunto.
 
